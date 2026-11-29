@@ -526,7 +526,6 @@ function startQuiz(){
     var ku=!!DATA[it.u].g;
     var letters=ku?['A','B','C','D']:['أ','ب','ج','د'];
     var qc=el('div','q'+(ku?' ku':''));
-    if(multi) qc.appendChild(el('div','qtag',esc(DATA[it.u].s[it.s].t)));
     qc.appendChild(el('div','qtext','<span class="qnum">'+(pi+1)+')</span> '+row[0]));
     if(row[3]) qc.appendChild(el('div','qsrc',esc(row[3])));
     row[1].forEach(function(opt,oi){
